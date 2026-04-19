@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Skill Exchange Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="dashboard.html" class="logo">SkillSwap</a>
+        <div class="nav-links">
+            <a href="dashboard.html">Explore</a>
+            <a href="profile.html" class="active">My Profile</a>
+            <a href="#" id="nav-logout">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="glass" style="padding: 2rem; max-width: 800px; margin: 0 auto;">
+            <div style="display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem;">
+                <div class="avatar" style="width: 80px; height: 80px; font-size: 2rem;" id="profile-initial">M</div>
+                <div>
+                    <h2 id="profile-name">My Name</h2>
+                    <p style="color: var(--text-secondary);" id="profile-email">email@example.com</p>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <!-- Skills Offered -->
+                <div>
+                    <h3>Skills I Offer</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem;">What can you teach others?</p>
+                    
+                    <div id="offered-list" style="margin-bottom: 1rem; min-height: 50px;"></div>
+                    
+                    <form id="form-add-offer" style="display: flex; gap: 0.5rem;">
+                        <input type="text" id="input-offer" class="form-control" placeholder="E.g., Web Design" required>
+                        <button type="submit" class="btn btn-primary">+</button>
+                    </form>
+                </div>
+
+                <!-- Skills Wanted -->
+                <div>
+                    <h3>Skills I Want to Learn</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 1rem;">What are you looking for?</p>
+                    
+                    <div id="wanted-list" style="margin-bottom: 1rem; min-height: 50px;"></div>
+                    
+                    <form id="form-add-want" style="display: flex; gap: 0.5rem;">
+                        <input type="text" id="input-want" class="form-control" placeholder="E.g., Python" required>
+                        <button type="submit" class="btn btn-primary">+</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
